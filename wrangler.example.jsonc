@@ -1,0 +1,10 @@
+{
+  "name": "hanyang-lms-reader",
+  "main": "dist/worker.js",
+  "compatibility_date": "2026-08-04",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": {"enabled": false},
+  "vars": {"PUBLIC_URL": "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev"},
+  "kv_namespaces": [{"binding": "OAUTH_KV", "id": "YOUR_KV_NAMESPACE_ID"}]
+}
